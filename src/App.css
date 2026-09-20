@@ -1,0 +1,98 @@
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+}
+
+.meta {
+  color: #8888aa;
+  font-size: 0.875rem;
+  margin: 0 0 1rem;
+}
+
+.composer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.composer input,
+.composer textarea {
+  background: #1a1a2e;
+  border: 1px solid #333355;
+  border-radius: 8px;
+  color: inherit;
+  padding: 0.75rem;
+  font: inherit;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+button {
+  background: #4a6cf7;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font: inherit;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.status {
+  font-size: 0.875rem;
+  color: #7ec8a4;
+}
+
+.notes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.notes li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  background: #1a1a2e;
+  border-radius: 8px;
+  padding: 1rem;
+  border-left: 3px solid #f0a500;
+}
+
+.notes li[data-synced='true'] {
+  border-left-color: #7ec8a4;
+}
+
+.notes li p {
+  margin: 0.25rem 0;
+  color: #aaaacc;
+}
+
+.notes li small {
+  color: #666688;
+}
+
+.notes li button {
+  background: transparent;
+  color: #888;
+  font-size: 1.25rem;
+  padding: 0 0.5rem;
+}
